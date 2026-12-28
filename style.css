@@ -1,8 +1,4 @@
 
-/* =========================================
-   1. GOOGLE FONT & GLOBAL STYLING
-========================================= */
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 * {
@@ -175,10 +171,6 @@ button {
 }
 
 
-/* =========================================
-   3. HERO BANNER
-========================================= */
-
 .hero {
     background: linear-gradient(110deg, #fff0b8, #ffe49b);
     padding: 48px 0 55px;
@@ -227,9 +219,7 @@ button {
 }
 
 
-/* =========================================
-   4. MENU MAIN LAYOUT
-========================================= */
+
 
 .menu-section {
     display: grid;
@@ -241,9 +231,6 @@ button {
 }
 
 
-/* =========================================
-   5. FILTER SIDEBAR
-========================================= */
 
 .filter-sidebar {
     background: #ffffff;
@@ -330,9 +317,6 @@ button {
 }
 
 
-/* =========================================
-   6. SORTING ROW
-========================================= */
 
 .sorting-row {
     display: flex;
@@ -373,10 +357,6 @@ button {
     cursor: pointer;
 }
 
-
-/* =========================================
-   7. PRODUCT GRID & CARDS
-========================================= */
 
 .product-grid {
     display: grid;
@@ -502,11 +482,6 @@ button {
     background: #e56d00;
     transform: scale(1.05);
 }
-
-
-/* =========================================
-   8. FOOTER
-========================================= */
 
 .footer {
     background: #20232c;
