@@ -128,6 +128,10 @@ Aspiring Frontend / Full Stack Developer
 
 ---
 
-\<p align="center">   Designed and developed with ❤️ by \<strong>Tushar Patel\</strong> \</p>
+<p align="center">
+  Designed and developed with ❤️ by <strong>Tushar Patel</strong>
+</p>
 
-\<p align="center">   © 2026 CrispBite. All Rights Reserved. \</p>
+<p align="center">
+  © 2026 CrispBite. All Rights Reserved.
+</p>
