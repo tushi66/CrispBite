@@ -1,62 +1,64 @@
-# 🍔 CrispBite | Responsive Food Menu Website
+# 🍽️ CrispBite | Responsive Restaurant Website
 
-<p align="center">
-  A modern and responsive food menu website built with HTML5 and CSS3.
-</p>
+\<p align="center">
+&#x20; A modern and responsive restaurant website built with HTML5 and CSS3.
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge" alt="Responsive Design">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
+&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-2EA44F?style=for-the-badge)" alt="Responsive Design">
+\</p>
 
 ---
 
 ## 📌 About The Project
 
-**CrispBite** is a modern food menu webpage designed to present delicious food items in a clean, attractive, and user-friendly interface.
+**CrispBite** is a modern restaurant website designed to showcase delicious food, introduce the restaurant, and present its menu and special packages in an attractive and user-friendly interface.
 
-The website focuses on responsive layouts, structured HTML, and modern CSS techniques to provide a smooth browsing experience across desktop, tablet, and mobile devices.
+The website features a clean layout, elegant typography, food photography, and responsive sections that provide a smooth browsing experience across desktop, tablet, and mobile devices.
 
-This project was developed as part of an HTML5 and CSS3 practical assignment.
+This project was developed to practice HTML5, CSS3, Flexbox, Grid, and responsive web design.
 
 ## ✨ Features
 
-- **Modern Navigation:** Clean header with navigation links and action icons.
-- **Hero Section:** Attractive banner with a clear page heading.
-- **Filter Sidebar:** Category, price, rating, and dietary preference options.
-- **Food Product Cards:** Eight food items with images, descriptions, ratings, prices, and badges.
-- **Sorting Section:** Styled product sorting dropdown.
-- **Interactive Styling:** Smooth hover effects and visual buttons.
-- **Responsive Footer:** Organized links and contact information.
+- **Modern Navigation:** Clean header with navigation links.
+- **Hero Section:** Attractive restaurant banner with a welcoming heading and menu button.
+- **About Section:** Restaurant introduction with food images and descriptive content.
+- **Food Menu:** Six food items displayed with images, names, prices, and descriptions.
+- **How It Works:** Three simple steps explaining the ordering process.
+- **Special Packages:** Promotional package section with details and imagery.
+- **Hover Effects:** Smooth visual transitions and interactive styling.
+- **Responsive Footer:** Organized navigation and contact section.
 - **Responsive Layout:** Optimized for desktop, tablet, and mobile screens.
 
 ## 🛠️ Technologies & Concepts
 
-| Technology | Usage |
-|---|---|
-| HTML5 | Semantic webpage structure |
-| CSS3 | Styling and visual design |
-| Flexbox | Navigation and component alignment |
-| CSS Grid | Product card layout |
-| Media Queries | Responsive design |
-| CSS Hover Effects | Interactive visual feedback |
+| Technology      | Usage                                        |
+| --------------- | -------------------------------------------- |
+| HTML5           | Webpage structure and semantic elements      |
+| CSS3            | Styling, colors, typography, and layouts     |
+| Flexbox         | Navigation and component alignment           |
+| CSS Grid        | Responsive section and card layouts          |
+| Media Queries   | Responsive design for different screen sizes |
+| CSS Transitions | Smooth hover effects                         |
+| Google Fonts    | Custom typography                            |
 
 ## 📱 Responsive Design
 
 CrispBite is designed to adapt to different screen sizes.
 
-| Device | Breakpoint |
-|---|---|
-| Desktop | 1200px and above |
-| Tablet | 768px – 1199px |
-| Mobile | 767px and below |
+| Device  | Breakpoint      |
+| ------- | --------------- |
+| Desktop | 901px and above |
+| Tablet  | 651px – 900px   |
+| Mobile  | 650px and below |
 
 ### Responsive Highlights
 
-- Desktop: Sidebar and product grid displayed side by side.
-- Tablet: Adjusted spacing and two-column product layout.
-- Mobile: Filters displayed above products with a single-column layout.
+- **Desktop:** Multi-column layouts with a spacious restaurant design.
+- **Tablet:** Adjusted grids, spacing, and section layouts.
+- **Mobile:** Centered content, single-column food cards, and optimized navigation.
 
 ## 📂 Project Structure
 
@@ -65,10 +67,7 @@ CrispBite/
 │
 ├── index.html
 ├── style.css
-├── README.md
-│
-└── screenshots/
-    └── (local images)
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -95,7 +94,7 @@ No additional dependencies or installation are required.
 
 ## 🖥️ Browser Compatibility
 
-The webpage is designed to work with modern browsers, including:
+The website is designed to work with modern browsers, including:
 
 - Google Chrome
 - Microsoft Edge
@@ -105,20 +104,21 @@ The webpage is designed to work with modern browsers, including:
 
 The main objectives of this project were to:
 
-- Understand semantic HTML5 elements.
-- Build layouts using CSS Flexbox and Grid.
-- Implement responsive design using media queries.
-- Create reusable and consistently styled product cards.
-- Improve webpage structure and CSS organization.
+- Build a structured webpage using HTML5.
+- Create attractive layouts using CSS Flexbox and Grid.
+- Implement responsive design using CSS media queries.
+- Organize restaurant content into reusable sections.
+- Style food cards with images, descriptions, and prices.
+- Improve CSS organization and mobile responsiveness.
 
 ## ⚠️ Project Scope
 
-This is a frontend UI assignment.
+This is a frontend UI project.
 
-- Filter options are visual elements only.
-- Sorting dropdown is for visual presentation only.
-- Product buttons do not perform actual shopping actions.
-- No JavaScript or backend functionality is included.
+- Navigation links are used for section navigation.
+- Menu and package buttons are visual elements.
+- No JavaScript functionality is included.
+- No backend, database, or online ordering functionality is implemented.
 
 ## 👨‍💻 Developer
 
@@ -128,10 +128,6 @@ Aspiring Frontend / Full Stack Developer
 
 ---
 
-<p align="center">
-  Designed and developed with ❤️ by <strong>Tushar Patel</strong>
-</p>
+\<p align="center">   Designed and developed with ❤️ by \<strong>Tushar Patel\</strong> \</p>
 
-<p align="center">
-  © 2026 CrispBite. All Rights Reserved.
-</p>
+\<p align="center">   © 2026 CrispBite. All Rights Reserved. \</p>
